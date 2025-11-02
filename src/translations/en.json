@@ -1,0 +1,40 @@
+{
+  "onboarding": {
+    "message": "Bem vindo ao Pilote Seguro App"
+  },
+  "settings": {
+    "about": "Sobre",
+    "app_name": "Nome do App",
+    "arabic": "Arabic",
+    "delete_user": "Excluir usuário",
+    "editProfile": "Editar",
+    "edital": "Edital",
+    "english": "English",
+    "faq": "Dúvidas?",
+    "generale": "Geral",
+    "github": "Github",
+    "info": "Mais Informações",
+    "language": "Language",
+    "links": "Links",
+    "logout": "Sair",
+    "more": "More",
+    "phase": "Segunda Fase",
+    "privacy": "Privacy Policy",
+    "profile": "Perfil",
+    "rate": "Rate",
+    "share": "Share",
+    "support": "Support",
+    "support_us": "Support Us",
+    "terms": "Terms of Service",
+    "theme": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "System",
+      "title": "Tema"
+    },
+    "title": "Configurações",
+    "version": "Versão",
+    "website": "Website"
+  },
+  "welcome": "Welcome to obytes app site"
+}
